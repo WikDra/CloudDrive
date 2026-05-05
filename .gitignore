@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.coverage
+build/
+dist/
+cloud_vault.sqlite3
+blobs/
+.DS_Store
